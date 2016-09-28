@@ -11,7 +11,6 @@ Action performed when the implementing object has been "clicked" on.
 ###### Signature: bool IsClicked()
 ###### Parameters: None
 ###### Returns: Boolean
-###### From: IClickable
 Called by the controller to determine if the element has been clicked.
 
 #### DoClickAction
