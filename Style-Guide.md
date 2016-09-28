@@ -18,7 +18,7 @@ Mono:
 >         code ();  
 >     }
 
-For this project, we _will_ use unnecessary open/close braces. One line if statements are quicker to write, but much less common. This makes it less likely that people are used to reading them, and will be less easy to understand as a result. They are also traps. 
+For this project, we _will_ use unnecessary open/close braces. One line if statements are quicker to write, but much less common. This makes it less likely that people are used to reading them, and will be slower to interpret as a result. They are also traps. 
 
     if (a)
         code ();
