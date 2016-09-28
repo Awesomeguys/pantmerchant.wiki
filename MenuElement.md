@@ -18,3 +18,13 @@ Text displayed on the menu button
 - UIContainer: Container
 
 Sets the Title, ClickAction, Name, Pos, Size, and Container fields to the provided values.
+
+#### Signature: MenuElement (String Title, Delegate ClickAction, String Name, Point2D Pos, Point2D Size, UIContainer Container)
+###### Parameters:
+- String Title
+- Delegate ClickAction
+- String Name
+- Point2D Pos
+- Point2D Size
+
+Equivalent to calling the initial constructor with Container set to UIContainer.GameWindow.
