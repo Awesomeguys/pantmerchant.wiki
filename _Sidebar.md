@@ -1,4 +1,6 @@
-# Code Documentation
+## [Home](https://github.com/frostypls/pantmerchant/wiki)
+## [Style Guide](https://github.com/frostypls/pantmerchant/wiki/Style-Guide)
 
-## UI Classes
+## Code Documentation
+### UI Classes
 - Button
