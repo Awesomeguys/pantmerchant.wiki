@@ -8,11 +8,15 @@ Internal name given to the UI element.
 
 #### Pos
 ###### Type: Point2D
-Determines the on-screen position of the UI element. These coordinates are _on screen_. A value of 0,0 equates to the top-left corner of the window, while a value of 800,600 will equate to the bottom-right corner of an 800x600 window, etc.
+The position of the UI element. These coordinates are _on screen_. Where the UI element is a part of a UI container, the position is relative to the position of the container, otherwise is relative to the program window.
 
 #### Size
 ###### Type: Point2D
-Determines the width and height of the UI element. Each component of the Point2D refers to the distance of that point from it's corresponding component in the Pos property. A Pos of 10,10 and a Size of 10,20 describes an oblong whose top-left corner is at position 10,10, whose top-right corner is at 20,10, whose bottom-left corner is at 10,30, and whose bottom-right corner is at 20,30.
+The width and height of the UI element. Each component of the Point2D refers to the distance of that point from it's corresponding component in the Pos property. A Pos of 10,10 and a Size of 10,20 describes an oblong whose top-left corner is at position 10,10, whose top-right corner is at 20,10, whose bottom-left corner is at 10,30, and whose bottom-right corner is at 20,30.
+
+#### Container
+###### Type: UIContainer
+The container of the UI element. For when UI elements need to exist within context menus, popup menus, etc.
 
 #### UIElementList
 ###### Static
@@ -25,13 +29,23 @@ Keeps track of all UI elements which have been created.
 Keeps track of all the UI elements which implement IClickable.
 
 ### Constructors
+
+###### Signature: UIElement (String Name, Point2D Pos, Point2D Size, UIContainer Container)
+###### Accepts:
+- String Name
+- Point2D Pos
+- Point2D Size
+- UIContainer Container
+
+Sets the Name, Pos, Size and Container properties to the provided values. Registers the UI element to the global list of UIElements and, if the child class implements IClickable, the IClickable list as well.
+
 ###### Signature: UIElement (String Name, Point2D Pos, Point2D Size)
 ###### Accepts:
 - String Name
 - Point2D Pos
 - Point2D Size
 
-Sets the Name, Pos and Size fields to the provided values. Also registers the new UI element to the global UI element list. If the child class implements IClickable, registers to the global IClickable list as well.
+Equivalent to calling the initial contstructor with UIContainer.GameWindow as the Container. Also registers the new UI element to the global UI element list. If the child class implements IClickable, registers to the global IClickable list as well.
 
 ### Methods
 #### Draw
