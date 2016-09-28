@@ -3,5 +3,4 @@
 
 # Code Documentation
 ## [UI Classes](https://github.com/frostypls/pantmerchant/wiki/UI-Classes)
-
-[UI Element](https://github.com/frostypls/pantmerchant/wiki/UI-Classes#ui-element)
+[UIElement](https://github.com/frostypls/pantmerchant/wiki/UI-Classes#uielement)
