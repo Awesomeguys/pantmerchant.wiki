@@ -1,4 +1,5 @@
 ### [Home](https://github.com/frostypls/pantmerchant/wiki)  
 ### [Style Guide](https://github.com/frostypls/pantmerchant/wiki/Style-Guide)  
 ### Code Documentation  
-[UI Classes](https://github.com/frostypls/pantmerchant/wiki/UI-Classes)  
+[View](https://github.com/frostypls/pantmerchant/wiki/View)
+[UI](https://github.com/frostypls/pantmerchant/wiki/UI)  
