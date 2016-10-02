@@ -12,9 +12,3 @@ Action performed when the implementing object has been "clicked" on.
 ###### Parameters: None
 ###### Returns: Boolean
 Called by the controller to determine if the element has been clicked.
-
-#### DoClickAction
-###### Signature: void DoClickAction()
-###### Parameters: None
-###### Returns: Void
-Calls the method pointed to by the ClickAction delegate.
