@@ -11,4 +11,4 @@ Action performed when the implementing object has been "clicked" on.
 ###### Signature: bool IsClicked()
 ###### Parameters: None
 ###### Returns: Boolean
-Called by the controller to determine if the element has been clicked.
+Used to determine whether the object has been clicked on or not.
