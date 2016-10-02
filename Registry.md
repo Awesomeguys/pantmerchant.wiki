@@ -1,4 +1,4 @@
-###### Abstract
+###### Static
 Global class used to keep track of objects which need to be collectively managed.
 
 ### Properties:
