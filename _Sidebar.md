@@ -3,3 +3,4 @@
 ### Code Documentation  
 [View](https://github.com/frostypls/pantmerchant/wiki/View)  
 [UI](https://github.com/frostypls/pantmerchant/wiki/UI)  
+[Entities](https://github.com/frostypls/pantmerchant/wiki/Entities)  
