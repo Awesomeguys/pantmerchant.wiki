@@ -1,4 +1,4 @@
-Abstract Base class to be used by all grid entities.
+Abstract base class to be used by all grid entities.
 
 ===
 
