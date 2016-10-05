@@ -1,7 +1,5 @@
 Abstract base class to be used by all grid entities.
 
-===
-
 ### Properties:
 **Position**  
 *Type: `Point`*  
