@@ -10,7 +10,7 @@ The position on the grid.
 ===
 
 ### Constructors
-#### Signature: `BaseEntity(Point Position, List<Point> Footprint)`
+Signature: `BaseEntity(Point Position, List<Point> Footprint)`
 ###### Parameters:
 - `Point Position`
 - `List<Point> Footprint`
