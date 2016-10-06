@@ -59,9 +59,8 @@ Use a positive amount for income, and negative amount for outgoings.
 Removes an income/outgoings stream with the key of `name` from the finance system.
 
 #### `SetStream(string name, int amount)`
-#### `GetStream(string name)`
-#### `GetStreamNames()`
-#### `GetStreamAmounts()`
+#### `GetStreamAmount(string name)`
+#### `GetStreams()`
 #### `RemoveAllStreams()`
 #### `GetNetAmount()`
 #### `UpdateMoneyFromNet()`
