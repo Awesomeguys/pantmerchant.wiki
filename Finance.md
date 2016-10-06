@@ -7,7 +7,7 @@ dat cash money.
 
 **Streams**  
 *Type: `Dictionary<string, int>`*  
-The income and outcome streams in key-value dictionary. The key is the name, and the value is the amount (negative for outcome).
+The income and outgoing streams in key-value dictionary. The key is the name, and the value is the amount.
 
 ===
 
