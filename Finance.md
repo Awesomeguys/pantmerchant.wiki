@@ -59,8 +59,33 @@ Use a positive amount for income, and negative amount for outgoings.
 Removes an income/outgoings stream with the key of `name` from the finance system.
 
 #### `SetStream(string name, int amount)`
+*Return Type: `void`*  
+*Parameters:*
+- `string name` The key name of the stream.
+- `int amount` The amount of money.
+
+Sets the value `amount` of an existing stream with key `name`.
+
 #### `GetStreamAmount(string name)`
+*Return Type: `int`*  
+*Parameters:*
+- `string name` The key name of the stream.
+
+Returns the value amount of the stream with key `name`.
+
 #### `GetStreams()`
+*Return Type: `Dictionary<string, int>`*  
+Returns a copy of the current dictionary of streams.
+
 #### `RemoveAllStreams()`
+*Return Type: `void`*  
+Removes all streams from the finance system.
+
 #### `GetNetAmount()`
+*Return Type: `int`*  
+Returns the net amount from all streams.  
+Adds up all the amount values of every stream in the dictionary to obtain the net amount.
+
 #### `UpdateMoneyFromNet()`
+*Return Type: `void`*  
+Adds the current net amount to the money.
