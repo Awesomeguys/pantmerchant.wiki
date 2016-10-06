@@ -12,7 +12,8 @@ The income and outcome streams in key-value dictionary. The key is the name, and
 ===
 
 ### Constructors
-Signature: `Finance()`
+Signature: `Finance()`  
+Initialises the finance system.
 
 ===
 
