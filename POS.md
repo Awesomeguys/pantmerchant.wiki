@@ -4,7 +4,7 @@ Static class for Point Of Sale system.
 
 #### `SellItem()`
 *Return Type: `int`*  
-Sells a single item. Calls [`SellItems(1)`](https://github.com/frostypls/pantmerchant/wiki/_new#sellitemsint-amount).  
+Sells a single item. Calculates the cost of the item then completes the transaction.  
 Returns the cost of transaction, or `-1` if failed.
 
 #### `SellItems(int amount)`
@@ -12,5 +12,5 @@ Returns the cost of transaction, or `-1` if failed.
 *Parameters:*
 - `int amount` The number of stock items to be sold.
 
-Calculates the cost of the item/s then completes the transaction.  
+Sells multiple items. Calculates the cost of the items then completes the transaction.  
 Returns the cost of transaction, or `-1` if failed.
