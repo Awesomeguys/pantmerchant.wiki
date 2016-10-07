@@ -1,9 +1,21 @@
 Static class for pants stock management.
 
 ### Properties:
-**Stock**  
+**Amount**  
 *Type: `int`*  
 The amount of stock available.
+
+**AmountPerDay**  
+*Type: `int`*  
+*Accessors:*
+- `get` Returns AmountPerDay.
+- `set` Sets AmountPerDay to value or 0 if value is negative. Updates the stock finance stream.
+
+The amount of stock to automatically purchase each day.
+
+**FinanceStreamName**  
+*Type: `string`*  
+The name (key) of the finance stream for stock activity.
 
 ===
 
@@ -15,32 +27,31 @@ Initialises the stock management system.
 
 ### Methods
 
-#### `AddStock(int stock)`
-*Return Type: `void`*  
+#### `Add(int amount)`
+*Return Type: `bool`*  
 *Parameters:*
-- `int stock` The number of stock items to be added.
+- `int amount` The number of stock items to be added.
 
 Adds the amount of stock.  
+Returns true if successful.
 
-#### `RemoveStock(int stock)`
+#### `Reduce(int amount)`
+*Return Type: `bool`*  
+*Parameters:*
+- `int amount` The number of stock items to be reduced.
+
+Reduces the amount of stock.  
+Returns true if successful.
+
+#### `Set(int amount)`
+*Return Type: `bool`*  
+*Parameters:*
+- `int amount` The number of stock items to set.
+
+Sets the amount of stock.  
+Returns true if successful.
+
+#### `Clear()`
 *Return Type: `void`*  
-*Parameters:*
-- `int stock` The number of stock items to be removed.
 
-Removes the amount of stock.  
-
-#### `BuyStock(int stock)`
-*Return Type: `int`*  
-*Parameters:*
-- `int stock` The number of stock items to be purchased.
-
-Buys the amount of stock if funds allow.  
-Returns the total cost of purchase.
-
-#### `BuyStockByPrice(int price)`
-*Return Type: `int`*  
-*Parameters:*
-- `int price` The max price to purchase stock.
-
-Buys as much stock as possible up to the max `price`, if funds allow.  
-Returns the amount of stock purchased.
+Removes all stock.
