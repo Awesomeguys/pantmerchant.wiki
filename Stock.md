@@ -1,27 +1,24 @@
-Static class for pants stock management.
+Static class for stock management.
 
 ### Properties:
 **Amount**  
 *Type: `int`*  
-The amount of stock available.
+The amount of stock available. Read-only.
 
 **AmountPerDay**  
 *Type: `int`*  
 *Accessors:*
 - `get` Returns AmountPerDay.
-- `set` Sets AmountPerDay to value or 0 if value is negative. Updates the stock finance stream.
+- `set` Sets AmountPerDay to value. Updates the stock finance stream.
 
 The amount of stock to automatically purchase each day.
-
-**FinanceStreamName**  
-*Type: `string`*  
-The name (key) of the finance stream for stock activity.
 
 ===
 
 ### Constructors
 Signature: `Stock()`  
-Initialises the stock management system.
+Initialises the stock management system.  
+Adds stock finance stream.
 
 ===
 
