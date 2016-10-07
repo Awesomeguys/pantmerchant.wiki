@@ -5,3 +5,4 @@
 [UI](https://github.com/frostypls/pantmerchant/wiki/UI)  
 [Entities](https://github.com/frostypls/pantmerchant/wiki/Entities)  
 [Finance](https://github.com/frostypls/pantmerchant/wiki/Finance)  
+[Stock](https://github.com/frostypls/pantmerchant/wiki/Stock)  
