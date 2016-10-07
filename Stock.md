@@ -55,3 +55,8 @@ Returns true if successful.
 *Return Type: `void`*  
 
 Removes all stock.
+
+#### `Update()`
+*Return Type: `void`*  
+
+Adds the amount per day to the stockpile.
